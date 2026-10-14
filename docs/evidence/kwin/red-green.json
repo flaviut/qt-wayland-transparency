@@ -1,0 +1,11 @@
+{
+  "backend": "kwin",
+  "baseline_reproduced": true,
+  "passed": true,
+  "repeat_max_channel_error": {
+    "baseline": 5,
+    "patched": 0,
+    "patched-x11": 0,
+    "x11": 0
+  }
+}

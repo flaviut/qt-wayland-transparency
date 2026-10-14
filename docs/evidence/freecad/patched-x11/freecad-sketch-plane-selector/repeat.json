@@ -1,0 +1,8 @@
+{
+  "actual": "repeat.client.png",
+  "bad_pixels": 0,
+  "max_channel_error": 0,
+  "passed": true,
+  "reference": "repeat.client.png",
+  "tolerance": 2
+}

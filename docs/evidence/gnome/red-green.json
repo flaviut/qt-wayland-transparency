@@ -1,0 +1,11 @@
+{
+  "backend": "gnome",
+  "baseline_reproduced": false,
+  "passed": true,
+  "repeat_max_channel_error": {
+    "baseline": 0,
+    "patched": 0,
+    "patched-x11": 0,
+    "x11": 0
+  }
+}

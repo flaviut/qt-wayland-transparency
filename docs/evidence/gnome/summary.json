@@ -1,0 +1,611 @@
+{
+  "backend": "gnome",
+  "baseline": [
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    }
+  ],
+  "patched": [
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    }
+  ],
+  "patched-x11": [
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    }
+  ],
+  "x11": [
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-zero",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-normal-one",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "opaque-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-normal-half",
+      "passed": true,
+      "state": "resized-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "initial-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "repeat-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "moved-right"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "returned-left"
+    },
+    {
+      "case": "translucent-stacked-half",
+      "passed": true,
+      "state": "resized-left"
+    }
+  ]
+}

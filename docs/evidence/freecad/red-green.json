@@ -1,0 +1,33 @@
+{
+  "gates": {
+    "baseline_reproduced": true,
+    "patched_matches_x11": true,
+    "patched_x11_matches_x11": true,
+    "repeated_frames_stable": true
+  },
+  "passed": true,
+  "qt_gui": {
+    "baseline": "/nix/store/jxf1rg30rvzssqq8p15grnrdda1axvlz-qtbase-6.11.2/lib/libQt6Gui.so.6.11.2",
+    "patched": "/nix/store/jl4d50qx6c2dy9gsasvkd9xfzx52r07x-qtbase-6.11.2/lib/libQt6Gui.so.6.11.2",
+    "patched-x11": "/nix/store/jl4d50qx6c2dy9gsasvkd9xfzx52r07x-qtbase-6.11.2/lib/libQt6Gui.so.6.11.2",
+    "x11": "/nix/store/jxf1rg30rvzssqq8p15grnrdda1axvlz-qtbase-6.11.2/lib/libQt6Gui.so.6.11.2"
+  },
+  "repeat_max_channel_error": {
+    "baseline": {
+      "initial": 4,
+      "wide": 0
+    },
+    "patched": {
+      "initial": 0,
+      "wide": 0
+    },
+    "patched-x11": {
+      "initial": 0,
+      "wide": 0
+    },
+    "x11": {
+      "initial": 0,
+      "wide": 0
+    }
+  }
+}

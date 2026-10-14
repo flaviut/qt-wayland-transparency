@@ -1,0 +1,8 @@
+{
+  "actual": "wide.client.png",
+  "bad_pixels": 0,
+  "max_channel_error": 0,
+  "passed": true,
+  "reference": "wide.client.png",
+  "tolerance": 2
+}

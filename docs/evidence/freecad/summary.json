@@ -1,0 +1,109 @@
+{
+  "application": "freecad",
+  "backend": "kwin",
+  "baseline": [
+    {
+      "bad_pixels": 73006,
+      "case": "freecad-sketch-plane-selector",
+      "passed": false,
+      "state": "initial"
+    },
+    {
+      "bad_pixels": 73006,
+      "case": "freecad-sketch-plane-selector",
+      "passed": false,
+      "state": "repeat"
+    },
+    {
+      "bad_pixels": 73006,
+      "case": "freecad-sketch-plane-selector",
+      "passed": false,
+      "state": "wide"
+    },
+    {
+      "bad_pixels": 73006,
+      "case": "freecad-sketch-plane-selector",
+      "passed": false,
+      "state": "wide-repeat"
+    }
+  ],
+  "patched": [
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "initial"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "repeat"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide-repeat"
+    }
+  ],
+  "patched-x11": [
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "initial"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "repeat"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide-repeat"
+    }
+  ],
+  "title": "FreeCAD 1.0.0 \u2014 KWin",
+  "x11": [
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "initial"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "repeat"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide"
+    },
+    {
+      "bad_pixels": 0,
+      "case": "freecad-sketch-plane-selector",
+      "passed": true,
+      "state": "wide-repeat"
+    }
+  ]
+}

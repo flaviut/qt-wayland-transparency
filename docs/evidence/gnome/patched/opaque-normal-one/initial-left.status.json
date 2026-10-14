@@ -1,0 +1,16 @@
+{
+  "actual_alpha": 8,
+  "client_origin": [
+    304,
+    190
+  ],
+  "frame": 0,
+  "frame_top": 30,
+  "gl_version": "4.6 (Compatibility Profile) Mesa 26.1.8",
+  "height": 480,
+  "platform": "wayland",
+  "qt_version": "6.11.2",
+  "renderer": "llvmpipe (LLVM 21.1.8, 256 bits)",
+  "requested_alpha": -1,
+  "width": 672
+}

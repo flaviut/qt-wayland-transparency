@@ -1,0 +1,661 @@
+[
+  {
+    "id": "kwin",
+    "title": "KWin",
+    "cases": [
+      {
+        "name": "opaque-normal-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/opaque-normal-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-half/initial-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 94
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/opaque-normal-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-half/repeat-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 95
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/opaque-normal-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-half/moved-right.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 120
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/opaque-normal-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-half/returned-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 95
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/opaque-normal-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-half/resized-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 95
+          }
+        ]
+      },
+      {
+        "name": "opaque-normal-one",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/opaque-normal-one/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-one/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/opaque-normal-one/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-one/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/opaque-normal-one/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-one/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/opaque-normal-one/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-one/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/opaque-normal-one/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-one/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "opaque-normal-zero",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/opaque-normal-zero/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-zero/initial-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 223
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/opaque-normal-zero/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-zero/repeat-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 223
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/opaque-normal-zero/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-zero/moved-right.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 223
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/opaque-normal-zero/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-zero/returned-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 223
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/opaque-normal-zero/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-normal-zero/resized-left.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 223
+          }
+        ]
+      },
+      {
+        "name": "opaque-stacked-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/opaque-stacked-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-stacked-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/opaque-stacked-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-stacked-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/opaque-stacked-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-stacked-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/opaque-stacked-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-stacked-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/opaque-stacked-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/opaque-stacked-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "translucent-normal-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/translucent-normal-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-normal-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/translucent-normal-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-normal-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/translucent-normal-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-normal-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/translucent-normal-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-normal-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/translucent-normal-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-normal-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "translucent-stacked-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/kwin/translucent-stacked-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-stacked-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/kwin/translucent-stacked-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-stacked-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/kwin/translucent-stacked-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-stacked-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/kwin/translucent-stacked-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-stacked-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/kwin/translucent-stacked-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/kwin/translucent-stacked-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gnome",
+    "title": "GNOME",
+    "cases": [
+      {
+        "name": "opaque-normal-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/opaque-normal-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/opaque-normal-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/opaque-normal-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/opaque-normal-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/opaque-normal-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "opaque-normal-one",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/opaque-normal-one/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-one/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/opaque-normal-one/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-one/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/opaque-normal-one/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-one/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/opaque-normal-one/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-one/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/opaque-normal-one/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-one/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "opaque-normal-zero",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/opaque-normal-zero/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-zero/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/opaque-normal-zero/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-zero/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/opaque-normal-zero/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-zero/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/opaque-normal-zero/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-zero/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/opaque-normal-zero/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-normal-zero/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "opaque-stacked-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/opaque-stacked-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-stacked-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/opaque-stacked-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-stacked-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/opaque-stacked-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-stacked-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/opaque-stacked-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-stacked-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/opaque-stacked-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/opaque-stacked-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "translucent-normal-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/translucent-normal-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-normal-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/translucent-normal-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-normal-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/translucent-normal-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-normal-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/translucent-normal-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-normal-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/translucent-normal-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-normal-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      },
+      {
+        "name": "translucent-stacked-half",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/gnome/translucent-stacked-half/initial-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-stacked-half/initial-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/gnome/translucent-stacked-half/repeat-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-stacked-half/repeat-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object moved right",
+            "unpatched": "snapshots/gnome/translucent-stacked-half/moved-right.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-stacked-half/moved-right.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Object returned",
+            "unpatched": "snapshots/gnome/translucent-stacked-half/returned-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-stacked-half/returned-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          },
+          {
+            "label": "Window resized",
+            "unpatched": "snapshots/gnome/translucent-stacked-half/resized-left.unpatched.vm.png",
+            "width": 1280,
+            "height": 800,
+            "patched": "snapshots/gnome/translucent-stacked-half/resized-left.patched.vm.png",
+            "changed": false,
+            "max_channel_error": 0
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "freecad",
+    "title": "FreeCAD 1.0.0 \u2014 KWin",
+    "cases": [
+      {
+        "name": "freecad-sketch-plane-selector",
+        "frames": [
+          {
+            "label": "Initial",
+            "unpatched": "snapshots/freecad/freecad-sketch-plane-selector/initial.unpatched.vm.png",
+            "width": 1920,
+            "height": 1080,
+            "patched": "snapshots/freecad/freecad-sketch-plane-selector/initial.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 119
+          },
+          {
+            "label": "Repeated frame",
+            "unpatched": "snapshots/freecad/freecad-sketch-plane-selector/repeat.unpatched.vm.png",
+            "width": 1920,
+            "height": 1080,
+            "patched": "snapshots/freecad/freecad-sketch-plane-selector/repeat.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 119
+          },
+          {
+            "label": "Wider window",
+            "unpatched": "snapshots/freecad/freecad-sketch-plane-selector/wide.unpatched.vm.png",
+            "width": 1920,
+            "height": 1080,
+            "patched": "snapshots/freecad/freecad-sketch-plane-selector/wide.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 93
+          },
+          {
+            "label": "Repeated wide frame",
+            "unpatched": "snapshots/freecad/freecad-sketch-plane-selector/wide-repeat.unpatched.vm.png",
+            "width": 1920,
+            "height": 1080,
+            "patched": "snapshots/freecad/freecad-sketch-plane-selector/wide-repeat.patched.vm.png",
+            "changed": true,
+            "max_channel_error": 93
+          }
+        ]
+      }
+    ]
+  }
+]

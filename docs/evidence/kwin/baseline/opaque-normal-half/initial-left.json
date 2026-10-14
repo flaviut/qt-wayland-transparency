@@ -1,0 +1,8 @@
+{
+  "actual": "initial-left.client.png",
+  "bad_pixels": 16384,
+  "max_channel_error": 94,
+  "passed": false,
+  "reference": "initial-left.client.png",
+  "tolerance": 2
+}

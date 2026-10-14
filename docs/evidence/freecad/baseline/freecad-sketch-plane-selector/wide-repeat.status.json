@@ -1,0 +1,44 @@
+{
+  "actual_alpha": 8,
+  "client_geometry": {
+    "height": 720,
+    "width": 1280,
+    "x": 0,
+    "y": 28
+  },
+  "dialog": true,
+  "frame": 3,
+  "frame_top": 0,
+  "freecad_version": [
+    "1",
+    "0",
+    "0",
+    "Unknown",
+    "Unknown",
+    "Unknown"
+  ],
+  "height": 720,
+  "planes": [
+    "XY-plane (Base plane)",
+    "XZ-plane (Base plane)",
+    "YZ-plane (Base plane)"
+  ],
+  "platform": "wayland",
+  "qt_version": "6.11.2",
+  "renderer": "llvmpipe (LLVM 21.1.8, 256 bits)",
+  "requested_alpha": 8,
+  "title": "FreeCAD sketch-plane selector \u2014 frame 3",
+  "viewport": [
+    343,
+    174,
+    937,
+    477
+  ],
+  "viewport_box": [
+    343,
+    202,
+    1280,
+    679
+  ],
+  "width": 1280
+}
