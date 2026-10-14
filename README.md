@@ -2,7 +2,7 @@
 
 Reproduce QTBUG-132197 and verify the proposed Qt patch using NixOS VM screenshots.
 
-[Report](https://flaviut.github.io/qt-wayland-transparency/) · [VM comparisons](https://flaviut.github.io/qt-wayland-transparency/viewer/) · [Test plan](PLAN.md)
+[Report](https://flaviutamas.com/qt-wayland-transparency/) · [VM comparisons](https://flaviutamas.com/qt-wayland-transparency/viewer/) · [Test plan](PLAN.md)
 
 Run on Linux with Nix and KVM:
 
