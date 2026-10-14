@@ -1,0 +1,110 @@
+diff --git a/src/gui/painting/qbackingstoredefaultcompositor.cpp b/src/gui/painting/qbackingstoredefaultcompositor.cpp
+index 0b24f8a2cf9..9f0c81b3b95 100644
+--- a/src/gui/painting/qbackingstoredefaultcompositor.cpp
++++ b/src/gui/painting/qbackingstoredefaultcompositor.cpp
+@@ -279,7 +279,8 @@ enum class PipelineBlend {
+ static QRhiGraphicsPipeline *createGraphicsPipeline(QRhi *rhi,
+                                                     QRhiShaderResourceBindings *srb,
+                                                     QRhiRenderPassDescriptor *rpDesc,
+-                                                    PipelineBlend blend)
++                                                    PipelineBlend blend,
++                                                    QRhiGraphicsPipeline::ColorMask colorWrite)
+ {
+     QRhiGraphicsPipeline *ps = rhi->newGraphicsPipeline();
+ 
+@@ -292,6 +293,7 @@ static QRhiGraphicsPipeline *createGraphicsPipeline(QRhi *rhi,
+         blend.dstColor = QRhiGraphicsPipeline::OneMinusSrcAlpha;
+         blend.srcAlpha = QRhiGraphicsPipeline::One;
+         blend.dstAlpha = QRhiGraphicsPipeline::One;
++        blend.colorWrite = colorWrite;
+         ps->setTargetBlends({ blend });
+     }
+         break;
+@@ -303,10 +305,16 @@ static QRhiGraphicsPipeline *createGraphicsPipeline(QRhi *rhi,
+         blend.dstColor = QRhiGraphicsPipeline::OneMinusSrcAlpha;
+         blend.srcAlpha = QRhiGraphicsPipeline::One;
+         blend.dstAlpha = QRhiGraphicsPipeline::One;
++        blend.colorWrite = colorWrite;
+         ps->setTargetBlends({ blend });
+     }
+         break;
+     default:
++    {
++        QRhiGraphicsPipeline::TargetBlend blend;
++        blend.colorWrite = colorWrite;
++        ps->setTargetBlends({ blend });
++    }
+         break;
+     }
+ 
+@@ -422,7 +430,9 @@ void QBackingStoreDefaultCompositor::updateUniforms(PerQuadData *d, QRhiResource
+     resourceUpdates->updateDynamicBuffer(d->ubuf, 116, 4, &textureSwizzle);
+ }
+ 
+-void QBackingStoreDefaultCompositor::ensureResources(QRhiResourceUpdateBatch *resourceUpdates, QRhiRenderPassDescriptor *rpDesc)
++void QBackingStoreDefaultCompositor::ensureResources(QRhiResourceUpdateBatch *resourceUpdates,
++                                                    QRhiRenderPassDescriptor *rpDesc,
++                                                    QRhiGraphicsPipeline::ColorMask colorWrite)
+ {
+     static const float vertexData[] = {
+         -1, -1, 0,   0, 0,
+@@ -458,13 +468,20 @@ void QBackingStoreDefaultCompositor::ensureResources(QRhiResourceUpdateBatch *re
+     if (!m_widgetQuadData.isValid())
+         m_widgetQuadData = createPerQuadData(m_texture.get());
+ 
++    if (m_colorWrite != colorWrite) {
++        m_psNoBlend.reset();
++        m_psBlend.reset();
++        m_psPremulBlend.reset();
++        m_colorWrite = colorWrite;
++    }
++
+     QRhiShaderResourceBindings *srb = m_widgetQuadData.srb; // just for the layout
+     if (!m_psNoBlend)
+-        m_psNoBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::None));
++        m_psNoBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::None, colorWrite));
+     if (!m_psBlend)
+-        m_psBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::Alpha));
++        m_psBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::Alpha, colorWrite));
+     if (!m_psPremulBlend)
+-        m_psPremulBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::PremulAlpha));
++        m_psPremulBlend.reset(createGraphicsPipeline(m_rhi, srb, rpDesc, PipelineBlend::PremulAlpha, colorWrite));
+ }
+ 
+ QPlatformBackingStore::FlushResult QBackingStoreDefaultCompositor::flush(QPlatformBackingStore *backingStore,
+@@ -547,7 +564,12 @@ QPlatformBackingStore::FlushResult QBackingStoreDefaultCompositor::flush(QPlatfo
+     if (!gotTextureFromGraphicsBuffer)
+         toTexture(backingStore, rhi, resourceUpdates, dirtyRegion, &flags);
+ 
+-    ensureResources(resourceUpdates, swapchain->renderPassDescriptor());
++    // Opaque windows keep the clear alpha even when child textures contain transparency.
++    QRhiGraphicsPipeline::ColorMask colorWrite = QRhiGraphicsPipeline::R
++            | QRhiGraphicsPipeline::G | QRhiGraphicsPipeline::B;
++    if (translucentBackground)
++        colorWrite |= QRhiGraphicsPipeline::A;
++    ensureResources(resourceUpdates, swapchain->renderPassDescriptor(), colorWrite);
+ 
+     UpdateUniformOptions uniformOptions;
+ #if Q_BYTE_ORDER == Q_LITTLE_ENDIAN
+diff --git a/src/gui/painting/qbackingstoredefaultcompositor_p.h b/src/gui/painting/qbackingstoredefaultcompositor_p.h
+index faea2721911..c2d53cb95bc 100644
+--- a/src/gui/painting/qbackingstoredefaultcompositor_p.h
++++ b/src/gui/painting/qbackingstoredefaultcompositor_p.h
+@@ -56,7 +56,8 @@ private:
+     };
+     Q_DECLARE_FLAGS(UpdateQuadDataOptions, UpdateQuadDataOption)
+ 
+-    void ensureResources(QRhiResourceUpdateBatch *resourceUpdates, QRhiRenderPassDescriptor *rpDesc);
++    void ensureResources(QRhiResourceUpdateBatch *resourceUpdates, QRhiRenderPassDescriptor *rpDesc,
++                         QRhiGraphicsPipeline::ColorMask colorWrite);
+     QRhiTexture *toTexture(const QImage &image,
+                            QRhi *rhi,
+                            QRhiResourceUpdateBatch *resourceUpdates,
+@@ -69,6 +70,7 @@ private:
+     std::unique_ptr<QRhiBuffer> m_vbuf;
+     std::unique_ptr<QRhiSampler> m_samplerNearest;
+     std::unique_ptr<QRhiSampler> m_samplerLinear;
++    QRhiGraphicsPipeline::ColorMask m_colorWrite;
+     std::unique_ptr<QRhiGraphicsPipeline> m_psNoBlend;
+     std::unique_ptr<QRhiGraphicsPipeline> m_psBlend;
+     std::unique_ptr<QRhiGraphicsPipeline> m_psPremulBlend;
