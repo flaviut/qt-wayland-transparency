@@ -469,7 +469,6 @@ patched/translucent-stacked-half/returned-left.json
 patched/translucent-stacked-half/returned-left.status.json
 patched/translucent-stacked-half/returned-left.vm.png
 rainbow-background.png
-red-green.json
 summary.json
 x11/opaque-normal-half/initial-left.client.png
 x11/opaque-normal-half/initial-left.diff.png

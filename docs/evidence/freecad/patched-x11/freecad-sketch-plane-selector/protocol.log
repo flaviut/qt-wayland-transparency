@@ -1,2 +1,2 @@
-Started [systemd-run] /nix/store/j9ngl64dbbg0jfbyn036f60fdh9lsq96-freecad-transparency-patched-1.0.0/bin/FreeCAD -u /tmp/freecad-patched-x11/user.cfg -s /tmp/freecad-patched-x11/system.cfg /etc/transparency/freecad_scene.FCMacro.
+Started [systemd-run] /nix/store/lljwhwb60nc75f7ic6rzx3zd1wnjf74x-freecad-transparency-patched-1.0.0/bin/FreeCAD -u /tmp/freecad-patched-x11/user.cfg -s /tmp/freecad-patched-x11/system.cfg /etc/transparency/freecad_scene.FCMacro.
 (qt.qpa.services) Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for 'org.freecad.FreeCAD'")

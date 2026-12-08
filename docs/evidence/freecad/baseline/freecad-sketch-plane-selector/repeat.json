@@ -1,7 +1,7 @@
 {
   "actual": "repeat.client.png",
-  "bad_pixels": 73006,
-  "max_channel_error": 119,
+  "bad_pixels": 73031,
+  "max_channel_error": 135,
   "passed": false,
   "reference": "repeat.client.png",
   "tolerance": 2

@@ -3,25 +3,25 @@
   "backend": "kwin",
   "baseline": [
     {
-      "bad_pixels": 73006,
+      "bad_pixels": 73031,
       "case": "freecad-sketch-plane-selector",
       "passed": false,
       "state": "initial"
     },
     {
-      "bad_pixels": 73006,
+      "bad_pixels": 73031,
       "case": "freecad-sketch-plane-selector",
       "passed": false,
       "state": "repeat"
     },
     {
-      "bad_pixels": 73006,
+      "bad_pixels": 73031,
       "case": "freecad-sketch-plane-selector",
       "passed": false,
       "state": "wide"
     },
     {
-      "bad_pixels": 73006,
+      "bad_pixels": 73031,
       "case": "freecad-sketch-plane-selector",
       "passed": false,
       "state": "wide-repeat"
@@ -29,53 +29,53 @@
   ],
   "patched": [
     {
-      "bad_pixels": 0,
+      "bad_pixels": 81,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "initial"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 81,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "repeat"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 81,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "wide"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 81,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "wide-repeat"
     }
   ],
   "patched-x11": [
     {
-      "bad_pixels": 0,
+      "bad_pixels": 2518,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "initial"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 2518,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "repeat"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 2518,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "wide"
     },
     {
-      "bad_pixels": 0,
+      "bad_pixels": 2518,
       "case": "freecad-sketch-plane-selector",
-      "passed": true,
+      "passed": false,
       "state": "wide-repeat"
     }
   ],

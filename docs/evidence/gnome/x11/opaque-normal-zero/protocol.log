@@ -1,2 +1,2 @@
-Started [systemd-run] /nix/store/nywhkj3msnhv1brn1770dqx4g5rcwwqs-qt-transparency-fixture-1/bin/transparency-fixture opaque-normal-zero /tmp/transparency-x11-opaque-normal-zero.
+Started [systemd-run] /nix/store/9zqhx75ld12ha6mc59y00z2qww0r25mv-qt-transparency-fixture-1/bin/transparency-fixture opaque-normal-zero /tmp/transparency-x11-opaque-normal-zero.
 Failed to register with host portal QDBusError("org.freedesktop.portal.Error.Failed", "Could not register app ID: App info not found for ''")

@@ -31,25 +31,26 @@ Earlier Qt fixes leave gaps in opaque-window composition:
 | `b46ffbca0cf` | Use separate alpha blending | Restores translucency; leaves unblended copy unchanged |
 | `f1fbd15105d` | Force opaque alpha during Wayland CSD blit | Server-decorated windows bypass that blit |
 
-The proposed patch preserves clear alpha with RGB-only writes for opaque
-backingstores. Translucent targets retain RGBA writes. RGB blend
-factors remain unchanged; opacity changes rebuild the cached pipelines.
+The patch preserves clear alpha by masking alpha writes on unblended draws
+into opaque backingstores. Blended draws still add to destination alpha, so
+opaque alpha stays at one. Translucent targets retain RGBA writes.
 
 ## Verified evidence
 
 NixOS 26.05, nixpkgs `7993f34ee47e28a3d607a525aadc6c94b73be728`,
-Qt 6.11.2, Mesa 26.1.8 llvmpipe. Comparisons use the OpenGL viewport cropped
-from the final VM display, excluding desktop clocks and decorations.
+Qt 6.11.2 with the patch from Qt commit `40adcd883ae`, and Mesa 26.1.8
+llvmpipe. Comparisons use the OpenGL viewport cropped from the final VM
+display, excluding desktop clocks and decorations.
 References are actual X11/Xwayland captures in the same VM.
 
 | Compositor | Stock Wayland matches | Patched Wayland matches | Patched X11 matches |
 | --- | ---: | ---: | ---: |
-| KWin 6.7.5 | 20/30 | 30/30 | 30/30 |
+| KWin 6.6.6 | 20/30 | 30/30 | 30/30 |
 | GNOME / Mutter 50.5 | 30/30 | 30/30 | 30/30 |
 
 KWin fails all alpha-zero and alpha-half opaque frames. Its alpha-one,
 widget-blending, and translucent controls pass. Every patched comparison has
-zero RGB channel error. KWin's repeated alpha-half frame drifts by five
+zero RGB channel error. KWin's repeated alpha-half frame drifts by ten
 channel levels; patched and X11 repeats drift by zero.
 
 ## FreeCAD reproduction
@@ -65,16 +66,16 @@ origin planes. Both variants use the same FreeCAD binary; recorded process maps
 verify the loaded QtGui library. Captures cover unchanged redraws and a wider
 window.
 
-| FreeCAD / KWin | Frames matching X11 | Maximum RGB error |
+| FreeCAD / KWin | Frames matching X11 | Pixels above tolerance per frame |
 | --- | ---: | ---: |
-| Stock Wayland | 0/4 | 119 |
-| Patched Wayland | 4/4 | 0 |
-| Patched X11 | 4/4 | 0 |
+| Stock Wayland | 0/4 | 73,031 |
+| Patched Wayland | 0/4 | 81 |
+| Patched X11 | 0/4 | 2,518 |
 
-Stock planes brighten, and the wider capture retains old plane edges.
-Unchanged stock frames drift by four channel levels initially and zero when
-wide; reference and patched repeats drift by zero. These captures demonstrate
-ghosting in the composed buffer.
+Stock Wayland shows ghosting across the planes. Patched differences are
+confined to plane outlines and labels. The stock X11 reference also varies
+between runs at those edges. Two completed runs failed the pixel gate; a
+third matched X11 in all four frames on both patched backends.
 
 ## Workaround and limits
 

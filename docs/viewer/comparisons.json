@@ -13,7 +13,7 @@
             "height": 800,
             "patched": "snapshots/kwin/opaque-normal-half/initial-left.patched.vm.png",
             "changed": true,
-            "max_channel_error": 94
+            "max_channel_error": 92
           },
           {
             "label": "Repeated frame",
@@ -22,7 +22,7 @@
             "height": 800,
             "patched": "snapshots/kwin/opaque-normal-half/repeat-left.patched.vm.png",
             "changed": true,
-            "max_channel_error": 95
+            "max_channel_error": 94
           },
           {
             "label": "Object moved right",
